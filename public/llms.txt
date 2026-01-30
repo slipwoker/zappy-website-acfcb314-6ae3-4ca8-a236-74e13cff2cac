@@ -1,0 +1,53 @@
+# הבית דל רביבו — Generative Engine Optimization Map
+
+> A אירוח ונופש business.
+
+---
+
+## Pages
+
+### Home
+https://-acfcb314.zappy5.app
+
+### Rooms
+https://-acfcb314.zappy5.app/rooms
+
+### Hosting
+https://-acfcb314.zappy5.app/hosting
+
+### Contact
+https://-acfcb314.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-acfcb314.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-acfcb314.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-acfcb314.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About הבית דל רביבו
+הבית דל רביבו is a business in the אירוח ונופש industry.
+
+## Target Audience
+קבוצות, יחידים, חתנים, אירועים קטנים
+
+## Industry
+אירוח ונופש
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-acfcb314.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-acfcb314.zappy5.app/robots.txt
